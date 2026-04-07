@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: teach-react-app
-          image: kavinkumarbaskar/teach-react-app:c412805a
+          image: kavinkumarbaskar/teach-react-app:9c2d28d3
           ports:
             - containerPort: 80
           resources:
